@@ -45,7 +45,8 @@ libqrencode _(optional)_ can be installed with:
 sudo apt-get install libqrencode-dev
 ```
 Once these are installed, they will be found by config and a `flo-qt` executable will be built by default.
-Installing FLO Core Wallet
+
+## Installing FLO Core Wallet
 Clone the FLO Core from a GitHub repository using git:
 ```
 git clone git://github.com/ranchimall/FLO-wallet-core.git flo
