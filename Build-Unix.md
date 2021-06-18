@@ -1,5 +1,5 @@
 
-# Installation of FLO Core wallet
+# Build guide (for Linux): FLO Core wallet
 **NOTE:** Check `doc/build-unix.md` for documentation
 
 ## OS Setup
