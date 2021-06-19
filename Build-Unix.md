@@ -61,9 +61,8 @@ cd flo
 make
 make install
 ```
-if the above code **fails** try using `sudo`. ie,
+if the above code **fails** try using `sudo`. i.e.,
 ```
-sudo make
 sudo make install
 ```
 This will build `flo-qt` as well if the dependencies are met. 
