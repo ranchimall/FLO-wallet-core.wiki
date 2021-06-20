@@ -1,6 +1,7 @@
 
 # Cross-compile and Build binaries
 Cross-compile and build binaries for other OS from Linux
+
 First, install the general dependencies:
 ```
 sudo apt-get install build-essential libtool autotools-dev automake pkg-config bsdmainutils curl
