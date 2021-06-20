@@ -1,6 +1,5 @@
 
-# Cross Build Binaries
-Cross-compile and Build binaries for other OS.
+# Cross-compile and Build binaries
 
 First, install the general dependencies:
 ```
