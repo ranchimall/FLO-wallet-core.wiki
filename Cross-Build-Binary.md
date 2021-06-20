@@ -45,3 +45,37 @@ cd ..
 make clean
 make
 ```
+
+# Linux
+
+## Building for 32-bit Linux
+To build executables for Linux 32-bit, install the following dependencies:
+```
+sudo apt-get install gcc-multilib g++-multilib
+```
+Then build using:
+```
+cd depends
+make HOST=i686-pc-linux-gnu
+cd ..
+./autogen.sh
+./configure --prefix=`pwd`/depends/i686-pc-linux-gnu
+make clean
+make
+```
+
+## Building for 64-bit Linux
+To build executables for Linux 64-bit, install the following dependencies:
+```
+sudo apt-get install gcc-multilib g++-multilib
+```
+Then build using:
+```
+cd depends
+make HOST=x86_64-pc-linux-gnu
+cd ..
+./autogen.sh
+./configure --prefix=`pwd`/depends/x86_64-pc-linux-gnu
+make clean
+make
+```
