@@ -9,9 +9,9 @@ Follow the steps given below to cross-compile and generate binaries for respecti
 - `flo-cli`, `flo-tx` ,`flod`  in `src/`
 - `flo-qt` in `src/qt/`
 
-## Windows
+# Windows
 
-### Building for 64-bit Windows
+## Building for 64-bit Windows
 To build executables for Windows 64-bit, install the following dependencies:
 ```
 sudo apt-get install g++-mingw-w64-x86-64 mingw-w64-x86-64-dev
@@ -27,7 +27,7 @@ make clean
 make
 ```
 
-### Building for 32-bit Windows
+## Building for 32-bit Windows
 To build executables for Windows 32-bit, install the following dependencies:
 ```
 sudo apt-get install g++-mingw-w64-i686 mingw-w64-i686-dev 
