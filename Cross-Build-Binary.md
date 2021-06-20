@@ -5,7 +5,7 @@ First, install the general dependencies:
 ```
 sudo apt-get install build-essential libtool autotools-dev automake pkg-config bsdmainutils curl
 ```
-**Note:** Also install all dependencies mentioned [here](Build-Unix).
+**Note:** Also install all dependencies mentioned [here](Build-Unix), if not done already.
 
 Follow the steps given below to cross-compile and generate binaries for respective OS. The binaries will be generated at the following locations: 
 - `flo-cli`, `flo-tx` ,`flod`  in `src/`
